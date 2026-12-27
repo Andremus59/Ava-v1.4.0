@@ -1,0 +1,53 @@
+## 🎉 Première version publique Windows (v1.4.0)
+
+Première version publique compilée de **Ava** pour Windows.
+
+### ✨ Nouveautés & Fonctionnalités
+
+* Nouveautés
+**Routine locale d'auto-régulation (sans coût modèle) :
+Ancrage immédiat des faits clés énoncés pendant la session (prénom, lieu, métier, projet, goûts/rejets) avec remplacement automatique des contradictions.
+**Fenêtre d'historique doublée (28 tours).
+**Ajustement dynamique du niveau de contrôle (Nominal / Guidée / Renforcée) dès qu'une répétition ou correction est détectée.
+Moteur de vocabulaire français enrichi : ajout de palettes tournantes et d'une détection des expressions répétées, avec suivi visible dans l'onglet Santé.
+
+* Améliorations & Correctifs
+**Filtre anti-répétition renforcé :
+Le texte brut des réponses n'est plus écrasé avant l'audit anti-répétition.
+Blocage étendu aux doublons exacts, quasi-paraphrases, bégaiements internes, échos d'un tour à l'autre, répétitions courtes et doublons sans ponctuation (y compris pendant le défilement des sous-titres).
+**Alertes réelles dans l'onglet Santé : passage en Vigilance dès la 1re répétition ou correction, et Critique à partir de 2 répétitions en 10 minutes, avec renforcement immédiat de l'auto-régulation.
+**Diction française resserrée (TTS) : nettoyage du texte avant lecture et consignes explicites sur les voyelles initiales, accentuées, nasales, liaisons et noms propres sur l'ensemble des voix et des routes de synthèse vocale.
+Note : lorsqu'une répétition survient en direct dans le flux audio déjà émis, elle est désormais signalée dans l'onglet Santé et resserre automatiquement les tours suivants.
+
+### 📥 Installation (Windows 10 / 11 - 64-bit)
+1. Téléchargez le fichier **Ava v1.4.0.exe** dans la section **Assets** juste en dessous.
+2. Lancez l'installateur. *(Si Windows SmartScreen affiche un avertissement bleu « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires** > **Exécuter quand même**).*
+
+---
+
+## 🎉 First Public Windows Release (v1.4.0)
+
+First public compiled release of **Ava** for Windows.
+
+### ✨ Features
+
+* New Features
+**Local self-regulation routine (zero model cost):
+Immediate anchoring of key session facts (first name, location, occupation, project, likes/dislikes) with automatic replacement of contradictions.
+**Doubled history window (28 turns).
+**Dynamic control level adjustment (Nominal / Guided / Reinforced) as soon as a repetition or correction is detected.
+Enhanced French vocabulary engine: added rotating palettes and repeated-expression detection, tracked directly in the Health tab.
+
+* Improvements & Fixes
+**Stronger anti-repetition filter:
+Raw response text is no longer overwritten prior to the anti-repetition audit.
+Detection now blocks exact duplicates, near-paraphrases, internal stutters, cross-turn echoes, short repetitions, and unpunctuated duplicates (including during live subtitle scrolling).
+**Real alerts in the Health tab: switches to Warning (Vigilance) on the 1st repetition or correction, and Critical at 2+ repetitions within 10 minutes, with immediate reinforcement of self-regulation.
+**Tighter French pronunciation (TTS): pre-playback text cleanup and explicit guidelines for initial, accented, and nasal vowels, liaisons, and proper nouns across all voices and speech synthesis routes.
+
+### 📥 Installation (Windows 10 / 11 - 64-bit)
+1. Download the **`[NomDuFichierSetup].exe`** file from the **Assets** section below.
+2. Run the installer. *(If Windows SmartScreen displays a blue "Windows protected your PC" warning, click **More info** > **Run anyway**).*
+
+---
+

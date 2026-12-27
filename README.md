@@ -2,7 +2,7 @@
 
 Ava est un compagnon numérique intelligent et expressif incarné par un avatar 3D temps réel. Conçu comme une présence discrète et naturelle — dans votre navigateur ou en widget bureau transparent toujours au premier plan sous Windows (Electron) — Ava converse avec vous à la voix ou par écrit, voit votre écran à la demande, réagit spontanément à votre activité logicielle, mémorise vos échanges d'une session à l'autre et s'auto-surveille localement pour préserver sa fluidité et sa cohérence.
 
-<div align center><img width="390" height="586" alt="Ava" src="https://github.com/user-attachments/assets/ba180242-40c6-48f2-9a65-d2211eb211f9" /></div>
+<p align="center"><img width="390" height="586" alt="Ava" src="https://github.com/user-attachments/assets/ba180242-40c6-48f2-9a65-d2211eb211f9" /></p>
 
 ---
 

@@ -1,0 +1,27 @@
+END-USER LICENSE AGREEMENT (EULA) - FREEWARE
+
+Copyright (c) 2026 Andremus Miklos. All rights reserved.
+
+1. GRANT OF LICENSE
+Andremus Miklos ("the Author") grants you a revocable, non-exclusive, non-transferable, limited license to download, install, and use "Ava" ("the Software") free of charge strictly for personal, non-commercial purposes.
+
+2. RESTRICTIONS
+You agree not to, and you will not permit others to:
+- License, sell, rent, lease, assign, distribute, host, or otherwise commercially exploit the Software.
+- Modify, make derivative works of, disassemble, decrypt, reverse compile, or reverse engineer any part of the Software.
+- Remove, alter, or obscure any proprietary notice (including any notice of copyright or trademark) of the Author.
+
+3. COMMERCIAL USE
+Any use of the Software for commercial, business, or professional purposes requires prior written permission and a separate commercial license from the Author.
+
+4. INTELLECTUAL PROPERTY
+The Software, including without limitation all code, graphics, user interface, and documentation, is the exclusive property of the Author and is protected by copyright and intellectual property laws.
+
+5. DISCLAIMER OF WARRANTY ("AS IS")
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE AUTHOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, OR FREE OF BUGS.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. THIRD-PARTY COMPONENTS
+This Software is built using Electron and includes open-source third-party components (such as Chromium and Node.js) governed by their respective licenses, which are distributed alongside the Software.

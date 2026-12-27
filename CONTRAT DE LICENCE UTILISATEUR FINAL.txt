@@ -1,0 +1,27 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF) - FREEWARE
+
+Copyright (c) 2026 Andremus Miklos. Tous droits réservés.
+
+1. OCTROI DE LICENCE
+Andremus Miklos (« l'Auteur ») vous accorde une licence révocable, non exclusive, non transférable et limitée pour télécharger, installer et utiliser "Ava" (« le Logiciel ») gratuitement, à des fins strictement personnelles et non commerciales.
+
+2. RESTRICTIONS
+Vous vous engagez à ne pas, et à ne pas autoriser des tiers à :
+- Concéder sous licence, vendre, louer, céder, distribuer, héberger ou exploiter commercialement le Logiciel de quelque manière que ce soit ;
+- Modifier, créer des œuvres dérivées, désassembler, décrypter, décompiler ou procéder à l'ingénierie inverse de toute partie du Logiciel ;
+- Supprimer, altérer ou masquer toute mention de propriété (y compris toute mention de droit d'auteur ou de marque) de l'Auteur.
+
+3. USAGE COMMERCIAL
+Toute utilisation du Logiciel à des fins commerciales, entrepreneuriales ou professionnelles nécessite l'autorisation écrite préalable de l'Auteur ainsi qu'une licence commerciale distincte.
+
+4. PROPRIÉTÉ INTELLECTUELLE
+Le Logiciel, y compris, sans s'y limiter, l'ensemble du code, des éléments graphiques, de l'interface utilisateur et de la documentation, demeure la propriété exclusive de l'Auteur et est protégé par les lois sur le droit d'auteur et la propriété intellectuelle.
+
+5. EXCLUSION DE GARANTIE (« EN L'ÉTAT »)
+LE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER ET D'ABSENCE DE CONTREFAÇON. L'AUTEUR NE GARANTIT PAS QUE LE LOGICIEL SERA EXEMPT D'ERREURS, DE BUGS OU D'INTERRUPTIONS.
+
+6. LIMITATION DE RESPONSABILITÉ
+EN AUCUN CAS L'AUTEUR NE POURRA ÊTRE TENU RESPONSABLE DE TOUTE RÉCLAMATION, TOUT DOMMAGE, TOUTE PERTE DE DONNÉES OU TOUTE AUTRE RESPONSABILITÉ, QUE CE SOIT DANS LE CADRE D'UNE ACTION CONTRACTUELLE, DÉLICTUELLE OU AUTRE, RÉSULTANT DE OU LIÉE AU LOGICIEL OU À SON UTILISATION.
+
+7. COMPOSANTS TIERS
+Ce Logiciel est développé avec Electron et intègre des composants tiers open-source (tels que Chromium et Node.js) régis par leurs propres licences, lesquelles sont distribuées avec le Logiciel.
